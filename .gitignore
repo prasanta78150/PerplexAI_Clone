@@ -43,3 +43,29 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# ===============================
+# Python (FastAPI / ML)
+# ===============================
+server/myenv/
+venv/
+.env
+__pycache__/
+*.pyc
+
+# ===============================
+# ML / Binary files (VERY IMPORTANT)
+# ===============================
+*.dll
+*.so
+*.bin
+*.dill
+*.pt
+*.pth
+
+# ===============================
+# Flutter extra build outputs
+# ===============================
+assets/build/
+*.apk
+*.aab
